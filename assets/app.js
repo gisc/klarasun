@@ -529,20 +529,12 @@
   /* ---------- Sun meter ---------- */
   var TOTAL = 9;
   var meter = document.querySelector('.sun-meter');
-  var raysG = meter.querySelector('.rays');
-  for (var r = 0; r < TOTAL; r++) {
-    var a = (r / TOTAL) * Math.PI * 2 - Math.PI / 2;
-    var l = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-    l.setAttribute('x1', 50 + Math.cos(a) * 30);
-    l.setAttribute('y1', 50 + Math.sin(a) * 30);
-    l.setAttribute('x2', 50 + Math.cos(a) * 44);
-    l.setAttribute('y2', 50 + Math.sin(a) * 44);
-    raysG.appendChild(l);
-  }
+  var ring = meter.querySelector('.ring');
   function renderMeter(pulse) {
     var n = Object.keys(state.done).length;
     document.getElementById('sun-count').textContent = n;
-    raysG.querySelectorAll('line').forEach(function (line, idx) { line.classList.toggle('on', idx < n); });
+    ring.style.strokeDashoffset = String(283 * (1 - n / TOTAL));
+    meter.style.setProperty('--n', n);
     meter.classList.toggle('lit', n >= TOTAL);
     document.querySelectorAll('[data-complete]').forEach(function (b) {
       var id = b.getAttribute('data-complete');
@@ -567,7 +559,7 @@
         track('journey/complete', 'Completed all 9 stops');
         setTimeout(function () { document.getElementById('read').scrollIntoView(); }, 1400);
       } else {
-        toast('A new ray for the Sun. ' + n + ' of ' + TOTAL + ' stops discovered.');
+        toast('The Sun grows brighter. ' + n + ' of ' + TOTAL + ' stops discovered.');
         var next = document.getElementById('stop-' + (+id + 1));
         if (next) setTimeout(function () { next.scrollIntoView(); }, 900);
       }
