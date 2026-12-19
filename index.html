@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Through Klara's Eyes · A discovery journey into Klara and the Sun</title>
+  <meta name="description" content="An illustrated, interactive discovery journey inspired by Kazuo Ishiguro's novel Klara and the Sun. Learn to see the world the way Klara does, then read the book." />
+  <meta property="og:title" content="Through Klara's Eyes" />
+  <meta property="og:description" content="An illustrated discovery journey inspired by Klara and the Sun by Kazuo Ishiguro." />
+  <meta property="og:image" content="https://gisc.github.io/klarasun/img/hero.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☀️</text></svg>" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <a class="skip" href="#journey">Skip to the journey</a>
+
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="brand-sun" aria-hidden="true"></span>Through Klara's Eyes</a>
+    <nav aria-label="Main">
+      <a href="#journey">Journey</a>
+      <a href="#questions">Big questions</a>
+      <a href="#journal">My journal</a>
+      <a class="nav-cta" href="#read" data-goatcounter-click="nav-read-the-book">Read the book</a>
+    </nav>
+  </header>
+
+  <!-- Sun meter: fills as stops are discovered -->
+  <aside class="sun-meter" aria-label="Sun's nourishment progress">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <g class="rays"></g>
+      <circle class="sun-core" cx="50" cy="50" r="22"></circle>
+      <g class="sun-face">
+        <path d="M40 47 q3 -4 6 0" /><path d="M54 47 q3 -4 6 0" />
+        <path d="M43 56 q7 6 14 0" />
+      </g>
+    </svg>
+    <div class="sun-meter-label"><span id="sun-count">0</span>/9 stops</div>
+  </aside>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">An illustrated companion to Kazuo Ishiguro's novel</p>
+        <h1>See the world the way <em>Klara</em> does.</h1>
+        <p class="lede">Klara is an Artificial Friend. She waits in a shop window, watches people with endless patience, and believes the Sun gives life to everything it touches. Walk nine small stops of her journey, notice what she notices, and ask the questions she asks.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stop-1" data-goatcounter-click="start-journey">Begin the journey</a>
+          <a class="btn btn-ghost" href="#read" data-goatcounter-click="hero-read-the-book">Get the book</a>
+        </div>
+        <p class="spoiler-note">☀︎ Spoiler-light: this journey follows the opening of the story and its big ideas, but never tells you how it ends. That part belongs to the book.</p>
+      </div>
+      <figure class="hero-art">
+        <img src="img/hero.jpg" width="1500" height="1000" alt="A robot girl with a dark bob haircut stands in a shop window, hands raised, smiling up at a bright smiling sun over a pastel city street." />
+      </figure>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how">
+      <div class="how-card"><span class="how-icon">👁</span><h3>Notice</h3><p>Each stop opens with a scene and something Klara would pay attention to.</p></div>
+      <div class="how-card"><span class="how-icon">✋</span><h3>Try it</h3><p>Play a small activity that lets you see, feel or decide like a character.</p></div>
+      <div class="how-card"><span class="how-icon">✎</span><h3>Reflect</h3><p>Write a thought in your private journal. It stays on your device.</p></div>
+      <div class="how-card"><span class="how-icon">☀</span><h3>Nourish</h3><p>Every stop you discover adds a ray to the Sun in the corner.</p></div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section id="journey" class="journey" aria-label="The discovery journey">
+      <div class="section-head">
+        <p class="eyebrow">The discovery journey</p>
+        <h2>Nine stops, one curious mind</h2>
+        <p>Klara learns by watching closely, guessing, and sometimes being wrong. You can too.</p>
+      </div>
+
+      <!-- STOP 1 -->
+      <article class="stop" id="stop-1" data-stop="1">
+        <figure class="stop-art"><img loading="lazy" src="img/store.jpg" width="1500" height="1000" alt="Robot companions sit in a cosy shop while a robot girl at the window watches passers-by: a hugging couple, an old man with a dog, a hurrying businessman." /></figure>
+        <div class="stop-body">
+          <p class="stop-num">Stop 1 · The shop window</p>
+          <h3>Learning to read people</h3>
+          <p>Klara starts her story in a store that sells Artificial Friends, companions for children. When it is her turn in the window, she does not just wait to be chosen. She studies everyone who passes: how they walk, how they hold each other, what their faces do when they think no one is looking.</p>
+          <p class="notice"><strong>Klara notices:</strong> a feeling is rarely just one thing. People can be happy and hurting at the same moment.</p>
+
+          <div class="activity" data-activity="emotions">
+            <h4>Try it: read the street</h4>
+            <p class="hint">Pick what you think each person feels. There is no wrong answer, only what you notice.</p>
+            <div class="emotion-cards"></div>
+            <p class="activity-result" aria-live="polite"></p>
+          </div>
+
+          <div class="reflect">
+            <label for="j-1">Reflect: When did you last feel two opposite things at once?</label>
+            <textarea id="j-1" data-journal="1" rows="3" placeholder="Your thought stays on this device…"></textarea>
+          </div>
+          <button class="btn btn-discover" data-complete="1">Mark this stop discovered ☀</button>
+        </div>
+      </article>
+
+      <figure class="quote">
+        <blockquote>“When we were new, Rosa and I were mid-store, on the magazines table side, and could see through more than half of the window.”</blockquote>
+        <figcaption>— Kazuo Ishiguro, <cite>Klara and the Sun</cite> · <a href="#read" data-goatcounter-click="quote-read-more">The opening line. Read on from here →</a></figcaption>
+      </figure>
+
+      <!-- STOP 2 -->
+      <article class="stop reverse" id="stop-2" data-stop="2">
+        <figure class="stop-art"><img loading="lazy" src="img/machine.jpg" width="1500" height="1000" alt="A yellow road-works machine with three smoke stacks puffs grey pollution into the sky while a kind sun tries to shine through." /></figure>
+        <div class="stop-body">
+          <p class="stop-num">Stop 2 · The Sun and the machine</p>
+          <h3>What gives life?</h3>
+          <p>Klara is solar powered, and she comes to believe the Sun gives a special nourishment, not only to machines but to people too. So when a noisy road machine fills the street with smoke and hides the Sun, it feels to her like something genuinely wrong has happened to the world.</p>
+          <p class="notice"><strong>Klara notices:</strong> she builds a whole belief system out of what she sees. Some of it is wrong, yet it guides everything she does with great sincerity.</p>
+
+          <div class="activity" data-activity="haze">
+            <h4>Try it: clear the sky</h4>
+            <p class="hint">Drag the slider to quiet the machine and let the Sun back in.</p>
+            <div class="haze-stage" aria-hidden="true">
+              <div class="haze-sun"></div>
+              <div class="haze-cloud c1"></div><div class="haze-cloud c2"></div><div class="haze-cloud c3"></div><div class="haze-cloud c4"></div>
+            </div>
+            <input type="range" min="0" max="100" value="0" id="haze-range" aria-label="Clear the pollution" />
+            <p class="activity-result" aria-live="polite"></p>
+          </div>
+
+          <div class="reflect">
+            <label for="j-2">Reflect: What is something you believe in that you could not prove to anyone?</label>
+            <textarea id="j-2" data-journal="2" rows="3" placeholder="Your thought stays on this device…"></textarea>
+          </div>
+          <button class="btn btn-discover" data-complete="2">Mark this stop discovered ☀</button>
+        </div>
+      </article>
+
+      <figure class="quote">
+        <blockquote>“The Sun always has ways to reach us.”</blockquote>
+        <figcaption>— Kazuo Ishiguro, <cite>Klara and the Sun</cite> · <a href="#read" data-goatcounter-click="quote-read-more">Discover how far Klara's faith goes →</a></figcaption>
+      </figure>
+
+      <!-- STOP 3 -->
+      <article class="stop" id="stop-3" data-stop="3">
+        <figure class="stop-art"><img loading="lazy" src="img/choosing.jpg" width="1500" height="1000" alt="A pale teenage girl in a cardigan presses her hand to the shop window and smiles at the robot girl inside, while her serious mother waits behind." /></figure>
+        <div class="stop-body">
+          <p class="stop-num">Stop 3 · Being chosen</p>
+          <h3>A promise through the glass</h3>
+          <p>A girl called Josie stops at the window and connects with Klara at once. She promises to come back. But days pass, and in a shop full of companions, Klara has to decide whether to wait for one particular child, even if it means being passed over by others.</p>
+          <p class="notice"><strong>Klara notices:</strong> Josie seems bright and warm, yet she walks slowly and looks tired. And her mother watches Klara with a strange, searching look.</p>
+
+          <div class="activity" data-activity="choice">
+            <h4>Try it: would you wait?</h4>
+            <p class="hint">Another customer seems interested in you. Josie has not come back yet.</p>
+            <div class="choice-row">
+              <button class="chip" data-choice="wait">Keep waiting for Josie</button>
+              <button class="chip" data-choice="go">Go with the new family</button>
+            </div>
+            <p class="activity-result" aria-live="polite"></p>
+          </div>
+
+          <div class="reflect">
+            <label for="j-3">Reflect: Who has kept a promise to you that mattered?</label>
+            <textarea id="j-3" data-journal="3" rows="3" placeholder="Your thought stays on this device…"></textarea>
+          </div>
+          <button class="btn btn-discover" data-complete="3">Mark this stop discovered ☀</button>
+        </div>
+      </article>
+
+      <figure class="quote">
+        <blockquote>“In the morning when the Sun returns. It’s possible for us to hope.”</blockquote>
+        <figcaption>— Kazuo Ishiguro, <cite>Klara and the Sun</cite> · <a href="#read" data-goatcounter-click="quote-read-more">Find out who keeps their promise →</a></figcaption>
+      </figure>
+
+      <!-- STOP 4 -->
+      <article class="stop reverse" id="stop-4" data-stop="4">
+        <figure class="stop-art"><img loading="lazy" src="img/home.jpg" width="1500" height="1000" alt="Sunlight falls across a bright country kitchen where the robot girl stands in a patch of light while the teenage girl rests on a sofa with a sketchbook." /></figure>
+        <div class="stop-body">
+          <p class="stop-num">Stop 4 · A new home</p>
+          <h3>Learning a household</h3>
+          <p>In Josie's house in the countryside, Klara has a whole new world to learn: the moods of the Mother, the strictness of the housekeeper, the patterns of the Sun moving across the floor. Josie is often unwell, and Klara starts to understand that her job may be bigger than keeping someone company.</p>
+          <p class="notice"><strong>Klara notices:</strong> even in a family that loves each other, people can be very lonely.</p>
+
+          <div class="activity" data-activity="sunpatch">
+            <h4>Try it: follow the Sun across the room</h4>
+            <p class="hint">Tap the windows to see where the light falls at different times of day.</p>
+            <div class="room" role="group" aria-label="Times of day">
+              <button class="chip" data-time="morning">Morning</button>
+              <button class="chip" data-time="noon">Noon</button>
+              <button class="chip" data-time="evening">Evening</button>
+              <div class="room-floor" aria-hidden="true"><div class="room-patch"></div><div class="room-klara">🤖</div></div>
+            </div>
+            <p class="activity-result" aria-live="polite"></p>
+          </div>
+
+          <div class="reflect">
+            <label for="j-4">Reflect: Where do you notice loneliness hiding in ordinary days?</label>
+            <textarea id="j-4" data-journal="4" rows="3" placeholder="Your thought stays on this device…"></textarea>
+          </div>
+          <button class="btn btn-discover" data-complete="4">Mark this stop discovered ☀</button>
+        </div>
+      </article>
+
+      <figure class="quote">
+        <blockquote>“Perhaps all humans are lonely. At least potentially.”</blockquote>
+        <figcaption>— Kazuo Ishiguro, <cite>Klara and the Sun</cite> · <a href="#read" data-goatcounter-click="quote-read-more">Meet the whole household in the book →</a></figcaption>
+      </figure>
+
+      <!-- STOP 5 -->
+      <article class="stop" id="stop-5" data-stop="5">
+        <figure class="stop-art"><img loading="lazy" src="img/rick.jpg" width="1500" height="1000" alt="A boy flies small robotic drone birds over a field of tall golden grass while the teenage girl laughs and the robot girl watches in wonder." /></figure>
+        <div class="stop-body">
+          <p class="stop-num">Stop 5 · The boy next door</p>
+          <h3>Two kinds of childhood</h3>
+          <p>Rick lives across the field and builds little robot birds. He and Josie have a plan for their future together. But in their world, many children have been "lifted", genetically improved to get ahead, and Rick has not. The adults around them treat that difference as if it decides everything.</p>
+          <p class="notice"><strong>Klara notices:</strong> at a gathering of lifted children, kindness and cruelty sit very close together.</p>
+
+          <div class="activity" data-activity="lifted">
+            <h4>Try it: the parent's dilemma</h4>
+            <p class="hint">Imagine a treatment could give your child better chances, but it carries a real risk. Move the slider to where you stand.</p>
+            <div class="scale-labels"><span>Never take the risk</span><span>Take it for their future</span></div>
+            <input type="range" min="0" max="100" value="50" id="lift-range" aria-label="How willing would you be?" />
+            <p class="activity-result" aria-live="polite"></p>
+          </div>
+
+          <div class="reflect">
+            <label for="j-5">Reflect: Is it fair to give some children an advantage others cannot have?</label>
+            <textarea id="j-5" data-journal="5" rows="3" placeholder="Your thought stays on this device…"></textarea>
+          </div>
+          <button class="btn btn-discover" data-complete="5">Mark this stop discovered ☀</button>
+        </div>
+      </article>
+
+      <!-- STOP 6 -->
+      <article class="stop reverse" id="stop-6" data-stop="6">
+        <figure class="stop-art"><img loading="lazy" src="img/falls.jpg" width="1500" height="1000" alt="At a misty waterfall in green hills, a woman in a dark coat looks searchingly at the robot girl standing beside her at a wooden railing." /></figure>
+        <div class="stop-body">
+          <p class="stop-num">Stop 6 · The waterfall</p>
+          <h3>Can someone be copied?</h3>
+          <p>The Mother takes Klara on a day trip to a waterfall. There, she asks Klara for something unexpected: to walk, speak and move exactly like Josie. Klara has watched Josie so closely that she can do it well. Perhaps too well.</p>
+          <p class="notice"><strong>Klara notices:</strong> the Mother's request is about much more than a game. Fear is underneath it.</p>
+
+          <div class="activity" data-activity="copy">
+            <h4>Try it: what makes you you?</h4>
+            <p class="hint">If someone copied these things about you perfectly, would it be you? Tap each one.</p>
+            <div class="choice-row wrap">
+              <button class="chip toggle" data-trait="voice">Your voice</button>
+              <button class="chip toggle" data-trait="habits">Your habits</button>
+              <button class="chip toggle" data-trait="memories">Your memories</button>
+              <button class="chip toggle" data-trait="looks">Your looks</button>
+              <button class="chip toggle" data-trait="loved">The people who love you</button>
+            </div>
+            <p class="activity-result" aria-live="polite"></p>
+          </div>
+
+          <div class="reflect">
+            <label for="j-6">Reflect: What part of you could never be learned by watching you?</label>
+            <textarea id="j-6" data-journal="6" rows="3" placeholder="Your thought stays on this device…"></textarea>
+          </div>
+          <button class="btn btn-discover" data-complete="6">Mark this stop discovered ☀</button>
+        </div>
+      </article>
+
+      <!-- STOP 7 -->
+      <article class="stop" id="stop-7" data-stop="7">
+        <figure class="stop-art"><img loading="lazy" src="img/city.jpg" width="1500" height="1000" alt="A city street drawn as a patchwork of overlapping boxes, like a robot's fragmented view, with the robot girl tilting her head in front." /></figure>
+        <div class="stop-body">
+          <p class="stop-num">Stop 7 · The city</p>
+          <h3>Seeing in boxes</h3>
+          <p>A trip to the city brings Klara into crowds, traffic and tall buildings. When things become too much, her vision splits the world into separate boxes, each showing a different fragment. Ishiguro uses this to show us a mind working hard to make sense of something overwhelming.</p>
+          <p class="notice"><strong>Klara notices:</strong> the adults are keeping something from Josie, and the reason for this trip is not quite what it seems.</p>
+
+          <div class="activity" data-activity="boxes">
+            <h4>Try it: see like Klara</h4>
+            <p class="hint">Switch on Klara's vision, then tap the boxes to bring the scene back together.</p>
+            <div class="boxes-stage" id="boxes-stage"></div>
+            <div class="choice-row">
+              <button class="chip" id="boxes-toggle">Overwhelm me</button>
+            </div>
+            <p class="activity-result" aria-live="polite"></p>
+          </div>
+
+          <div class="reflect">
+            <label for="j-7">Reflect: How does your mind cope when everything is too much at once?</label>
+            <textarea id="j-7" data-journal="7" rows="3" placeholder="Your thought stays on this device…"></textarea>
+          </div>
+          <button class="btn btn-discover" data-complete="7">Mark this stop discovered ☀</button>
+        </div>
+      </article>
+
+      <!-- STOP 8 -->
+      <article class="stop reverse" id="stop-8" data-stop="8">
+        <figure class="stop-art"><img loading="lazy" src="img/barn.jpg" width="1500" height="1000" alt="At sunset the robot girl walks alone through tall golden grass toward an old barn as a big orange sun sinks behind it." /></figure>
+        <div class="stop-body">
+          <p class="stop-num">Stop 8 · The barn</p>
+          <h3>A walk toward the setting Sun</h3>
+          <p>From the house, Klara can see a barn across the fields where the Sun seems to go down each evening. She decides to go there and ask the Sun for help. It is one of the most moving parts of the book: an act of faith by someone who has no one to teach her what faith is.</p>
+          <p class="notice"><strong>Klara notices:</strong> she must offer something in return. Hope, for Klara, comes with a promise of her own.</p>
+
+          <div class="activity" data-activity="wish">
+            <h4>Try it: make your own request to the Sun</h4>
+            <p class="hint">What would you ask for, and what would you offer in return?</p>
+            <div class="wish-form">
+              <input type="text" id="wish-ask" maxlength="120" placeholder="I would ask for…" />
+              <input type="text" id="wish-give" maxlength="120" placeholder="In return I would…" />
+              <button class="btn btn-small" id="wish-send">Send it to the Sun</button>
+            </div>
+            <div class="wish-sky" aria-live="polite"></div>
+          </div>
+
+          <div class="reflect">
+            <label for="j-8">Reflect: Is hope still worth something if it is built on a mistake?</label>
+            <textarea id="j-8" data-journal="8" rows="3" placeholder="Your thought stays on this device…"></textarea>
+          </div>
+          <button class="btn btn-discover" data-complete="8">Mark this stop discovered ☀</button>
+        </div>
+      </article>
+
+      <figure class="quote">
+        <blockquote>“Hope,” he said. “Damn thing never leaves you alone.”</blockquote>
+        <figcaption>— Kazuo Ishiguro, <cite>Klara and the Sun</cite> · <a href="#read" data-goatcounter-click="quote-read-more">See what hope costs in the novel →</a></figcaption>
+      </figure>
+
+      <!-- STOP 9 -->
+      <article class="stop" id="stop-9" data-stop="9">
+        <figure class="stop-art"><img loading="lazy" src="img/heart.jpg" width="1500" height="1000" alt="The robot girl and the teenage girl sit together by a sunny window, holding hands, with the sun glowing softly." /></figure>
+        <div class="stop-body">
+          <p class="stop-num">Stop 9 · The human heart</p>
+          <h3>The question at the centre</h3>
+          <p>As the story deepens, the characters circle one question: is there something special inside each person that could never be copied, coded or replaced? Some say no. Klara, who has studied Josie more closely than anyone, slowly arrives at her own answer.</p>
+          <p class="notice"><strong>Your turn:</strong> Klara's answer, and how her story ends, are waiting for you in the book.</p>
+
+          <div class="activity" data-activity="heart">
+            <h4>Try it: where would you look?</h4>
+            <p class="hint">If the "special something" exists, where is it? Choose one.</p>
+            <div class="choice-row wrap">
+              <button class="chip" data-heart="inside">Deep inside the person</button>
+              <button class="chip" data-heart="between">In the people who love them</button>
+              <button class="chip" data-heart="nowhere">It does not exist</button>
+            </div>
+            <p class="activity-result" aria-live="polite"></p>
+          </div>
+
+          <div class="reflect">
+            <label for="j-9">Reflect: What do you think makes a person irreplaceable?</label>
+            <textarea id="j-9" data-journal="9" rows="3" placeholder="Your thought stays on this device…"></textarea>
+          </div>
+          <button class="btn btn-discover" data-complete="9">Mark this stop discovered ☀</button>
+        </div>
+      </article>
+      <figure class="quote">
+        <blockquote>“Of course, a human heart is bound to be complex. But it must be limited.”</blockquote>
+        <figcaption>— Kazuo Ishiguro, <cite>Klara and the Sun</cite> · <a href="#read" data-goatcounter-click="quote-read-more">Is it? Read Klara's answer →</a></figcaption>
+      </figure>
+
+    </section>
+
+    <!-- BIG QUESTIONS -->
+    <section id="questions" class="questions">
+      <div class="section-head">
+        <p class="eyebrow">For readers, classrooms and book clubs</p>
+        <h2>Big questions to carry with you</h2>
+      </div>
+      <div class="q-grid">
+        <details class="q-card"><summary><span>🤖</span> Can a machine love?</summary><p>Klara's devotion to Josie looks like love. Does it matter whether she "really" feels it, if she acts with total care? What would count as proof?</p></details>
+        <details class="q-card"><summary><span>☀️</span> Faith and the Sun</summary><p>Klara's trust in the Sun is a kind of religion invented from observation. How is it similar to, or different from, the beliefs humans hold?</p></details>
+        <details class="q-card"><summary><span>🧬</span> The price of an advantage</summary><p>"Lifting" promises a better future but divides children into winners and the left-behind. What technologies in our world raise the same question?</p></details>
+        <details class="q-card"><summary><span>🫶</span> Loneliness</summary><p>Almost every character is lonely in some way. Why do you think Ishiguro puts a robot at the centre of a story about human isolation?</p></details>
+        <details class="q-card"><summary><span>👁</span> The unreliable observer</summary><p>We only see what Klara sees, and she sometimes misunderstands. What do you understand that she does not, and when did you first notice the gap?</p></details>
+        <details class="q-card"><summary><span>🕰</span> What we owe the ones who serve us</summary><p>How should people treat the companions, helpers and tools that care for them? Does the book answer this, or leave it with you?</p></details>
+      </div>
+    </section>
+
+    <!-- JOURNAL -->
+    <section id="journal" class="journal">
+      <div class="section-head">
+        <p class="eyebrow">Private to you</p>
+        <h2>My Klara journal</h2>
+        <p>Everything you write is saved only in this browser. Download it to keep, or bring it to your book club.</p>
+      </div>
+      <div class="journal-box">
+        <div id="journal-list" class="journal-list"><p class="muted">Your reflections will appear here as you write them.</p></div>
+        <div class="journal-actions">
+          <button class="btn btn-small" id="journal-download">Download my journal</button>
+          <button class="btn btn-small btn-ghost" id="journal-clear">Clear everything</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- READ THE BOOK -->
+    <section id="read" class="read">
+      <figure class="read-art"><img loading="lazy" src="img/reading.jpg" width="1500" height="1000" alt="A reader curls up in a cosy armchair by a sunny window with a coral-orange hardback, a cup of tea beside them." /></figure>
+      <div class="read-body">
+        <p class="eyebrow">The real journey is the book</p>
+        <h2>Read <em>Klara and the Sun</em></h2>
+        <p>This site only walks you to the edge of the story. Kazuo Ishiguro, winner of the Nobel Prize in Literature, tells it with a quietness and precision no summary can give you. Find out what Klara decides, what the Sun does, and what she finally understands about the human heart.</p>
+        <div class="publisher-links">
+          <a class="btn btn-primary" href="https://www.faber.co.uk/9780571364879-klara-and-the-sun.html" target="_blank" rel="noopener" data-goatcounter-click="out-faber" data-goatcounter-title="Faber &amp; Faber (UK publisher)">Faber &amp; Faber (UK)</a>
+          <a class="btn btn-primary" href="https://www.penguinrandomhouse.com/books/653825/klara-and-the-sun-by-kazuo-ishiguro/9780593318171/" target="_blank" rel="noopener" data-goatcounter-click="out-knopf" data-goatcounter-title="Knopf / Penguin Random House (US publisher)">Knopf / Penguin Random House (US)</a>
+        </div>
+        <p class="small">Prefer to borrow? Ask at your local library: it is widely available in print, ebook and audiobook.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>An independent, non-commercial learning companion made by a fan to encourage reading. Not affiliated with or endorsed by Kazuo Ishiguro or his publishers. <em>Klara and the Sun</em> © Kazuo Ishiguro. Illustrations are original fan art.</p>
+    <p><a href="#top">Back to the top ↑</a></p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/app.js"></script>
+  <script data-goatcounter="https://klarasun.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
